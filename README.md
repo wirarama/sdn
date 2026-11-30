@@ -15,6 +15,8 @@ sdn/
 ├── data/topology.json    # topologi mesh 10 switch (delay, bandwidth, loss)
 ├── colab/                # versi NetworkX murni (tanpa Ryu/Mininet/WSL) — jalan di Google Colab
 │   ├── tutorial_simulasi_jaringan_networkx.ipynb   # TUTORIAL: topologi, metrik, simulasi paket, ekspor dataset
+│   ├── template_reinforcement_learning_networkx.ipynb  # TEMPLATE RL: Q-learning routing dari data tutorial
+│   ├── template_federated_learning_networkx.ipynb      # TEMPLATE FL: federated Q-routing dari data tutorial
 │   ├── 01_optimasi_jaringan_networkx_colab.ipynb
 │   └── 02_deteksi_ddos_networkx_colab.ipynb
 ├── notebooks/
@@ -60,6 +62,11 @@ Tiga notebook tutorial menjelaskan simulasi jaringan dari dasar, dengan hasil ya
 | `colab/tutorial_simulasi_jaringan_networkx.ipynb` | **NetworkX saja** (Colab, tanpa WSL): galeri topologi, metrik graf, model antrean, simulasi paket discrete-event, uji ketahanan | topologi JSON + flow berlabel + fitur per jendela |
 
 Alur keluaran: topologi JSON yang diekspor tutorial bisa dimuat `01_optimasi_jaringan.ipynb`/notebook optimasi Colab; dataset flow/fitur diproses `02_deteksi_ddos.ipynb`.
+
+Dua **template** di `colab/` memuat topologi hasil `tutorial_simulasi_jaringan_networkx.ipynb` (`hasil_networkx/tutorial/topologi_*.json`) dan siap diadaptasi:
+- `template_reinforcement_learning_networkx.ipynb` — agen **Q-learning** merutekan paket dengan reward terurai (+tiba/±kemajuan/−delay/−hop/−loop/−kongesti/−timeout), dibandingkan dengan jalur oracle.
+- `template_federated_learning_networkx.ipynb` — **Federated Q-Routing**: tiap region jadi klien, tabel-Q digabung tiap ronde (visit-weighted/FedAvg), dibandingkan Global vs Lokal vs Terpusat vs Oracle.
+
 
 ## Alternatif tanpa WSL: notebook Google Colab (NetworkX)
 Bila instalasi WSL/Mininet gagal, gunakan folder `colab/`. Notebook di sana hanya memakai networkx, numpy, pandas, matplotlib, dan scikit-learn, yang semuanya sudah tersedia di Colab.
