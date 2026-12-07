@@ -1,0 +1,8 @@
+topologi,switch,link,derajat_rata,diameter,konektivitas_link,konektivitas_node,jalur_alternatif
+linear,5,4,1.6,4,1,1,tidak
+tree,7,6,1.7142857142857142,4,1,1,tidak
+ring,6,6,2.0,3,2,2,ya
+mesh,5,10,4.0,1,4,4,ya
+fat-tree,20,32,3.2,4,2,2,ya
+acak,10,20,4.0,3,3,2,ya
+json,6,5,1.6666666666666667,5,1,1,tidak

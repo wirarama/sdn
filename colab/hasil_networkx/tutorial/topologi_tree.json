@@ -1,0 +1,96 @@
+{
+ "description": "Topologi tree dari tutorial NetworkX",
+ "nodes": [
+  "s1",
+  "s2",
+  "s3",
+  "s4",
+  "s5",
+  "s6",
+  "s7"
+ ],
+ "edges": [
+  {
+   "source": "s5",
+   "target": "s2",
+   "delay": 1.0,
+   "bandwidth": 50.0,
+   "loss": 0.002
+  },
+  {
+   "source": "s2",
+   "target": "s1",
+   "delay": 1.0,
+   "bandwidth": 100.0,
+   "loss": 0.001
+  },
+  {
+   "source": "s2",
+   "target": "s4",
+   "delay": 1.0,
+   "bandwidth": 100.0,
+   "loss": 0.0
+  },
+  {
+   "source": "s7",
+   "target": "s3",
+   "delay": 5.0,
+   "bandwidth": 50.0,
+   "loss": 0.0
+  },
+  {
+   "source": "s6",
+   "target": "s3",
+   "delay": 3.0,
+   "bandwidth": 100.0,
+   "loss": 0.001
+  },
+  {
+   "source": "s1",
+   "target": "s3",
+   "delay": 2.0,
+   "bandwidth": 50.0,
+   "loss": 0.002
+  }
+ ],
+ "hosts": {
+  "h1": "s4",
+  "h2": "s4",
+  "h3": "s5",
+  "h4": "s5",
+  "h5": "s6",
+  "h6": "s6",
+  "h7": "s7",
+  "h8": "s7"
+ },
+ "pos": {
+  "s1": [
+   0.0,
+   0.0
+  ],
+  "s2": [
+   -0.5,
+   -1.0
+  ],
+  "s3": [
+   0.5,
+   -1.0
+  ],
+  "s4": [
+   -1.5,
+   -2.0
+  ],
+  "s5": [
+   -0.5,
+   -2.0
+  ],
+  "s6": [
+   0.5,
+   -2.0
+  ],
+  "s7": [
+   1.5,
+   -2.0
+  ]
+ }
+}

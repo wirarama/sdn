@@ -17,6 +17,8 @@ sdn/
 │   ├── tutorial_simulasi_jaringan_networkx.ipynb   # TUTORIAL: topologi, metrik, simulasi paket, ekspor dataset
 │   ├── template_reinforcement_learning_networkx.ipynb  # TEMPLATE RL: Q-learning routing dari data tutorial
 │   ├── template_federated_learning_networkx.ipynb      # TEMPLATE FL: federated Q-routing dari data tutorial
+│   ├── template_ddos_federated_learning.ipynb         # TEMPLATE deteksi DDoS (FedAvg, detektor per region)
+│   ├── template_ddos_reinforcement_learning.ipynb     # TEMPLATE deteksi+mitigasi DDoS (RL izinkan/blokir)
 │   ├── 01_optimasi_jaringan_networkx_colab.ipynb
 │   └── 02_deteksi_ddos_networkx_colab.ipynb
 ├── notebooks/
@@ -66,6 +68,8 @@ Alur keluaran: topologi JSON yang diekspor tutorial bisa dimuat `01_optimasi_jar
 Dua **template** di `colab/` memuat topologi hasil `tutorial_simulasi_jaringan_networkx.ipynb` (`hasil_networkx/tutorial/topologi_*.json`) dan siap diadaptasi:
 - `template_reinforcement_learning_networkx.ipynb` — agen **Q-learning** merutekan paket dengan reward terurai (+tiba/±kemajuan/−delay/−hop/−loop/−kongesti/−timeout), dibandingkan dengan jalur oracle.
 - `template_federated_learning_networkx.ipynb` — **Federated Q-Routing**: tiap region jadi klien, tabel-Q digabung tiap ronde (visit-weighted/FedAvg), dibandingkan Global vs Lokal vs Terpusat vs Oracle.
+- `template_ddos_federated_learning.ipynb` — **deteksi DDoS federated**: tiap region melatih detektor lokal (regresi logistik), digabung **FedAvg**; data berlabel per jendela (laju, entropi IP sumber, proporsi protokol) termasuk flash crowd; bandingkan Global vs Lokal vs Terpusat.
+- `template_ddos_reinforcement_learning.ipynb` — **deteksi+mitigasi DDoS dengan RL**: agen Q-learning memilih izinkan/blokir tiap jendela dengan reward operasional (tangkap serangan vs biaya false alarm); termasuk sweep trade-off biaya false alarm.
 
 
 ## Alternatif tanpa WSL: notebook Google Colab (NetworkX)
